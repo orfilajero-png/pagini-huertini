@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Huertili Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <h1>🌱 Huertili Dashboard</h1>
+    <p class="subtitulo">Monitoreo en tiempo real</p>
+
+    <div class="contenedor">
+
+        <div class="card">
+            <div class="icono">🌬</div>
+            <div class="titulo">Humedad del Aire</div>
+            <div class="valor" id="humedadAire">--</div>
+            <div class="unidad">%</div>
+        </div>
+
+        <div class="card">
+            <div class="icono">🌱</div>
+            <div class="titulo">Humedad del Suelo</div>
+            <div class="valor" id="humedadSuelo">--</div>
+            <div class="unidad">%</div>
+        </div>
+
+        <div class="card">
+            <div class="icono">🌡</div>
+            <div class="titulo">Temperatura</div>
+            <div class="valor" id="temperatura">--</div>
+            <div class="unidad">°C</div>
+        </div>
+
+    </div>
+
+    <footer>
+        Huertili © 2025 — Creado por Jero 🌿
+    </footer>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
